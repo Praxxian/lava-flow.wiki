@@ -1,0 +1,1 @@
+This module allows you to import your notes from Obsidian MD into Foundry journal entries.
